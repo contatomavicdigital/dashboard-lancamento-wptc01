@@ -1,0 +1,16 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/meta"
+  to = "/.netlify/functions/meta"
+  status = 200
+
+[[redirects]]
+  from = "/api/ga4"
+  to = "/.netlify/functions/ga4"
+  status = 200
+
+[functions]
+  node_bundler = "esbuild"

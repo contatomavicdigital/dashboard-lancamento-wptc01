@@ -1,0 +1,8 @@
+{
+  "name": "dashboard-lancamento",
+  "version": "1.0.0",
+  "description": "Dashboard de captação - Workshop Por Trás da Caneta",
+  "dependencies": {
+    "@google-analytics/data": "^4.5.0"
+  }
+}
